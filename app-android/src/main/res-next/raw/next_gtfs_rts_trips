@@ -1,0 +1,107 @@
+101,0,'Carref Estrie',1
+100,0,'Talbot & Bowen',1
+200,0,'Ston Cegep',2
+201,0,'Universite Bishop',2
+300,0,'13e Av & 24 Juin',3
+301,0,'Carref Estrie',3
+401,0,'Carref Estrie',4
+400,0,'Galvin/Trembles',4
+500,0,'13e Av & 24 Juin',5
+501,0,'Ston Cegep',5
+601,0,'Lisieux-Lachine',6
+600,0,'Ston Campus',6
+701,0,'Belvedere S & Hallee',7
+700,0,'CHUSFL (Abribus)',7
+800,0,'CHUSFL (Abribus)',8
+801,0,'Ston Campus',8
+900,0,'Chardonerets & Marika',9
+901,0,'Ston Campus',9
+1100,0,'Pl St-Joseph',11
+1101,0,'Universite Bishop',11
+1201,0,'Carref Estrie',12
+1200,0,'Ston Cegep',12
+1401,0,'Ston Campus',14
+1400,0,'Ston Cegep',14
+1500,0,'Plage Blanchard',15
+1501,0,'Ston Campus',15
+1600,0,'Prospect & Ontario',16
+1601,0,'Ston Campus',16
+1701,0,'Pl Dussault',17
+1700,0,'Ston Cegep',17
+1801,0,'Frontière & Bourassa',18
+1800,0,'Ston Campus',18
+1901,0,'Lisieux-Lachine',19
+1900,0,'Ston Cegep',19
+2000,0,'St-François/Boulogne',20
+2001,0,'Ston Cegep',20
+2100,0,'CHUSFL (Abribus)',21
+2101,0,'Duplessis/Lemire',21
+2200,0,'CHUSFL (Abribus)',22
+2201,0,'Galvin/Trembles',22
+2300,0,'King E/Lemire',23
+2301,0,'Pl Fleurimont',23
+2401,0,'St-Roch & É.-Fontaine',24
+2400,0,'Ston Campus',24
+2501,0,'13e Av & 24 Juin',25
+2500,0,'Sanctuaire/Champêtre',25
+2600,0,'Carref Estrie',26
+2601,0,'Portland/Robert-Boyd',26
+2700,0,'Ston Campus',27
+2701,0,'Val-Du-Lac',27
+2800,0,'Alexander-Galt/Beattie/Willowdale',28
+2801,0,'Universite Bishop',28
+3600,0,'Carref Estrie',36
+3601,0,'Plaza Ouest',36
+5000,0,'Carref Estrie',50
+5001,0,'V-D-Arbres/Arbrisse',50
+5100,0,'Kruger',51
+5101,0,'Ston Cegep',51
+5201,0,'Bourque/Parc',52
+5200,0,'Plaza Ouest',52
+5500,0,'13e Av & 24 Juin',55
+5501,0,'Du Manoir',55
+5700,0,'13e Av & 24 Juin',57
+5701,0,'Carref Estrie',57
+40100,0,'CHUSFL (Abribus)',401
+40101,0,'Stat Gaspé',401
+41101,0,'Carref Estrie',411
+41100,0,'Pl St-Joseph',411
+44801,0,'Stat IGA',448
+44800,0,'Stat Northrop-Frye',448
+44900,0,'King E/Cégep',449
+44901,0,'Stat Northrop-Frye',449
+45300,0,'CHUSFL (Abribus)',453
+45301,0,'Ston Campus',453
+45400,0,'CHUSFL (Abribus)',454
+45401,0,'Stat Northrop-Frye',454
+60100,0,'STS (Roy/Cabana)',601
+60101,0,'Ston Campus',601
+60201,0,'STS (Roy/Cabana)',602
+60200,0,'Ston Cegep',602
+60300,0,'Carref Estrie',603
+60301,0,'STS (Roy/Cabana)',603
+60400,0,'CHUSFL (Entrée Principale)',604
+60401,0,'STS (Roy/Cabana)',604
+60500,0,'André & Thibault',605
+60501,0,'STS (Roy/Cabana)',605
+60601,0,'STS (Roy/Cabana)',606
+60600,0,'Universite Bishop',606
+60701,0,'Plaza Ouest',607
+60700,0,'STS (Roy/Cabana)',607
+60800,0,'King E & Raby',608
+60801,0,'STS (Roy/Cabana)',608
+90300,0,'Ston Cegep',903
+90400,0,'13e Av & 24 Juin',904
+90401,0,'Ston Cegep',904
+90700,0,'Carref Estrie',907
+90801,0,'Ston Cegep',908
+91201,0,'Carref Estrie',912
+91200,0,'Ston Cegep',912
+91301,0,'Galt O & Lisieux',913
+91701,0,'Pl Dussault',917
+91700,0,'Ston Cegep',917
+91801,0,'Pl Dussault',918
+91800,0,'Ston Campus',918
+91900,0,'Ston Cegep',919
+2400080000,0,'King E & Raby',24000800
+2400080001,0,'Plaza Ouest',24000800
